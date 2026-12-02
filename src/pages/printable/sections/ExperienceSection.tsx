@@ -22,7 +22,7 @@ const ExperienceSection = ({}: ExperienceSectionProps) => {
 
   return (
     <>
-      <SectionTitle>경력</SectionTitle>
+      <SectionTitle>{t("printable.experience")}</SectionTitle>
 
       <Spacer height={"10px"} />
 

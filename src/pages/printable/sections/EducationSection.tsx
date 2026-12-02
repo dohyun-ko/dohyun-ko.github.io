@@ -13,7 +13,7 @@ const EducationSection = ({}: EducationSectionProps) => {
 
   return (
     <>
-      <SectionTitle>학력</SectionTitle>
+      <SectionTitle>{t("printable.education")}</SectionTitle>
 
       <Spacer height={"10px"} />
 

@@ -64,19 +64,19 @@ const SkillSection = ({}: SkillSectionProps) => {
   return (
     <>
       <Flex>
-        <SectionTitle>보유기술</SectionTitle>
+        <SectionTitle>{t("printable.skills")}</SectionTitle>
       </Flex>
 
       <Spacer height={"10px"} />
 
       <Grid gridTemplateColumns="70px 1fr" gap={"0px"}>
-        <Text>전문:</Text>
+        <Text>{t("printable.skillExpert")}</Text>
 
         <Text font={Font.SourceCodePro} className={"source-code-pro"}>
           React&nbsp; TypeScript&nbsp; Next.js
         </Text>
 
-        <Text>활용:</Text>
+        <Text>{t("printable.skillFamiliar")}</Text>
 
         <Text font={Font.SourceCodePro}>
           Python&nbsp; NestJS&nbsp; FastAPI&nbsp; Flutter

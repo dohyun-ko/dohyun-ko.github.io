@@ -3,6 +3,13 @@ import experience from "./experience";
 
 export const main = {
   techStackLabel: "사용 기술",
+  printable: {
+    skills: "보유기술",
+    skillExpert: "전문:",
+    skillFamiliar: "활용:",
+    experience: "경력",
+    education: "학력",
+  },
   title: {
     developer: "Generalist FE 개발자",
     name: "고도현 | Dohyun Ko | 산업기능요원 보충역",

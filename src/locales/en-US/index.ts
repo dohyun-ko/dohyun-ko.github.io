@@ -3,6 +3,13 @@ import experience from "./experience";
 
 export const main = {
   techStackLabel: "Technologies",
+  printable: {
+    skills: "Skills",
+    skillExpert: "Expert:",
+    skillFamiliar: "Familiar:",
+    experience: "Experience",
+    education: "Education",
+  },
   title: { developer: "Generalist Frontend Developer", name: "Dohyun Ko" },
   introduction:
     "A front-end developer, I have led web and app development in startups and labs, with extensive experience from early development to user analytics. \n Focused on developing user-centered services utilizing a diverse technology stack. I also run conferences and work to vitalize the local developer ecosystem",
