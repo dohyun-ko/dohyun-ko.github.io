@@ -9,6 +9,18 @@ const current = {
       startedAt: "2025-01",
       projects: [
         {
+          name: "Momo AI Development",
+          isImportant: true,
+          startedAt: "2026-11",
+          url: "https://usemomo.ai",
+          description: "Developed Momo, a personal AI agent.",
+          whatIDid: [
+            "Developed in-app and external phone call features",
+            "Developed User Secret Storage",
+            "Developed the agent harness",
+          ],
+        },
+        {
           name: "ALF Development",
           isImportant: true,
           startedAt: "2025-04",
@@ -25,11 +37,24 @@ const current = {
           name: "CoS Development",
           isImportant: true,
           startedAt: "2026-07",
+          endedAt: "2026-10",
           description:
-            "Developing CoS, an agent that automates customer data integration, analysis, and business tasks.",
+            "Developed CoS, an agent that automates customer data integration, analysis, and business tasks.",
           whatIDid: [
             "Developed the agent system backend",
             "Reduced prompt noise",
+          ],
+        },
+        {
+          name: "Issue Tracker Development",
+          isImportant: true,
+          startedAt: "2026-10",
+          endedAt: "2026-11",
+          description:
+            "Developed Issue Tracker, a product that automatically creates and categorizes tickets from customer conversations.",
+          whatIDid: [
+            "Developed the ticket system UI",
+            "Developed Linear and GitHub integrations",
           ],
         },
       ],
