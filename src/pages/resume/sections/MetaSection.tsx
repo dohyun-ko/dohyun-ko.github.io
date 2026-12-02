@@ -9,7 +9,7 @@ const MetaSection = ({}: MetaSectionProps) => {
       <Content>
         <Flex>
           <Text font={Font.Thin} size={"1.25rem"}>
-            Last update: 2025-10-13
+            Last update: 2026-12-03
           </Text>
         </Flex>
       </Content>
