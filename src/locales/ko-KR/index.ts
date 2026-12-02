@@ -11,7 +11,7 @@ export const main = {
     education: "학력",
   },
   title: {
-    developer: "소프트웨어 엔지니어",
+    developer: "Software Engineer",
     name: "고도현 | Dohyun Ko | 산업기능요원 보충역",
   },
   introduction:
