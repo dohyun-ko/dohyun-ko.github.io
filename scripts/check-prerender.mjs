@@ -12,7 +12,7 @@ for (const prefix of ["", "/ko"]) {
     assert.match(body, /<h1\b[^>]*>[^<]+<\/h1>/, pathname);
     assert.ok(body.includes(korean ? "고도현" : "Dohyun Ko"), pathname);
     assert.ok(
-      body.includes(korean ? "프론트엔드 개발자로" : "A front-end developer"),
+      body.includes(korean ? "프론트엔드로 시작해" : "A software engineer who started in frontend"),
       pathname,
     );
     assert.match(body, /O2ARC 3\.0/, pathname);

@@ -10,9 +10,9 @@ export const main = {
     experience: "Experience",
     education: "Education",
   },
-  title: { developer: "Generalist Frontend Developer", name: "Dohyun Ko" },
+  title: { developer: "Software Engineer", name: "Dohyun Ko" },
   introduction:
-    "A front-end developer, I have led web and app development in startups and labs, with extensive experience from early development to user analytics. \n Focused on developing user-centered services utilizing a diverse technology stack. I also run conferences and work to vitalize the local developer ecosystem",
+    "A software engineer who started in frontend and now works across backend and agent systems. At Channel Corp., I have built LLM-based products including ALF, an AI customer support agent; CoS, a business automation agent; and Momo, a personal AI agent. I put UX first, even when it comes at a technical cost.",
   current,
   education: {
     attendedLectures: [
