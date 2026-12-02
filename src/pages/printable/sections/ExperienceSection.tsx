@@ -10,14 +10,14 @@ const ExperienceSection = ({}: ExperienceSectionProps) => {
   const { t } = useTranslation();
 
   const organizations = [
+    ...(t("current.organizations", {
+      returnObjects: true,
+    }) as Organization[]),
     ...(
       t("experience.experiences", {
         returnObjects: true,
       }) as Organization[]
     ).reverse(),
-    ...(t("current.organizations", {
-      returnObjects: true,
-    }) as Organization[]),
   ].filter((experience) => experience.isImportant);
 
   return (
